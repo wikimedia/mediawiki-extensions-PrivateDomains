@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"privatedomains-desc": "خاص ای میل پتے آلے ورتن آلیاں تئیں ترمیم محدود کرݨ ݙیندا ہے",
+	"privatedomains-nomanageaccess": "تہاڈے کول ایں وکی کیتے اجازت ݙتے ڳئے نجی ڈومین سنبھالݨ دے کافی حقوق کائنی۔ صرف وکی بیوروکریٹ تے عملے دے ارکان کوں رسائی ہے۔\n\nجے تساں لاگ ان کائنی، تساں شاید [[Special:UserLogin|لاگ ان]] تھیوݨا چاہیدا ہے۔",
+	"privatedomains": "نجی ڈومین سنبھالو",
+	"privatedomains-ifemailcontact": "نئیں تاں، جے تہاݙے کوئی سوال ہن تاں مہربانی کر تے [[Special:EmailUser/$1|$1]] نال رابطہ کرو۔",
+	"saveprivatedomains-success": "نجی ڈومین تبدیلیاں محفوظ تھی ڳیاں۔",
+	"privatedomains-invalidemail": "معاف کرو، ایں وکی تئیں رسائی $1 دے ممبراں تئیں محدود ہے۔\nجے تہاݙا ای میل پتہ $1 نال وابستہ ہے، تاں تساں اپݨے [[Special:Preferences|کھاتہ ترجیح صفحے]] تے اپݨا ای میل پتہ درج یا ول تصدیق کر سڳدو۔\nتساں ایں وکی تے صفحے ݙیکھ سڳدو، پر ترمیم کائنی کر سڳسو۔",
+	"privatedomains-affiliatenamelabel": "تنظیم دا ناں:",
+	"privatedomains-emailadminlabel": "رسائی مسئلیاں یا سوالاں کیتے رابطہ ورتن آلا ناں:",
+	"action-privatedomains": "نجی ڈومین سنبھالو",
+	"right-privatedomains": "نجی ڈومین سنبھالو"
+}
