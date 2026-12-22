@@ -11,9 +11,13 @@
  * @license GPL-2.0-or-later
  */
 
+use MediaWiki\Content\ContentHandler;
+use MediaWiki\Exception\UserBlockedError;
 use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\Title\Title;
+use MediaWiki\User\UserGroupMembership;
 
 /**
  * Main extension class

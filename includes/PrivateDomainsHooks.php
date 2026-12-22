@@ -3,6 +3,7 @@
 use MediaWiki\EditPage\EditPage;
 use MediaWiki\Hook\AlternateEditHook;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\User\User;
 use MediaWiki\User\UserGroupManager;
 
 /**
@@ -11,16 +12,9 @@ use MediaWiki\User\UserGroupManager;
  * @file
  */
 class PrivateDomainsHooks implements AlternateEditHook {
-	/**
-	 * @var UserGroupManager
-	 */
-	private $userGroupManager;
-
-	/**
-	 * @param UserGroupManager $userGroupManager
-	 */
-	public function __construct( UserGroupManager $userGroupManager ) {
-		$this->userGroupManager = $userGroupManager;
+	public function __construct(
+		private readonly UserGroupManager $userGroupManager,
+	) {
 	}
 
 	/**
