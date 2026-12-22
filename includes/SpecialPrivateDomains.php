@@ -125,8 +125,9 @@ class SpecialPrivateDomains extends SpecialPage {
 		$this->checkReadOnly();
 
 		// Is the user blocked?
-		if ( $user->getBlock() ) {
-			throw new UserBlockedError( $user->getBlock() );
+		$block = $user->getBlock();
+		if ( $block ) {
+			throw new UserBlockedError( $block );
 		}
 
 		// If there was a message, display it.

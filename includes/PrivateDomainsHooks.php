@@ -1,5 +1,6 @@
 <?php
 
+use MediaWiki\EditPage\EditPage;
 use MediaWiki\Hook\AlternateEditHook;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\User\UserGroupManager;
@@ -27,7 +28,7 @@ class PrivateDomainsHooks implements AlternateEditHook {
 	 * access to edit page and show information box.
 	 *
 	 * @param EditPage $editpage
-	 * @return bool
+	 * @return bool|void
 	 */
 	public function onAlternateEdit( $editpage ) {
 		$user = $editpage->getContext()->getUser();
